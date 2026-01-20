@@ -1,0 +1,137 @@
+#root {
+  /* max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem; */
+  width: 100%;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/***************** Header **************************/
+.Header {
+  transition: all 0.5s;
+  z-index: 997;
+  box-shadow: 0px 2px 20px rgba(1, 41, 112, 0.1);
+  background-color: #fff;
+  height: 10vh;
+  display: flex;
+  align-items: center;       
+  justify-content: space-between; 
+
+  font-size: 13px;
+}
+
+/***************** Burger button **************************/
+.burger-button {
+  position: relative;
+  width: 30px;
+  height: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.burger-button span {
+  display: block;
+  height: 4px;
+  background-color: #1e1e2f; 
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.burger-button.open span:nth-child(1) {
+  transform: rotate(45deg) translateY(9px);
+}
+
+.burger-button.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-button.open span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-9px);
+}
+
+
+/***************** Side Bar **************************/
+.sidebar {
+  width: 250px;                
+  background-color: #1e1e2f;
+  color: black;
+  transition: width 0.3s;
+  overflow: hidden;            
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.open {
+  width: 250px;                
+}
+
+.sidebar.closed {
+  width: 0px;                 
+}
+
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-btn {
+  color: black;
+  border: none;
+  width: 200px;           
+  padding: 20px;
+  margin: 10px auto;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.3s, opacity 0.3s;  
+  text-align: left;
+}
+
+
+.sidebar.closed .menu-btn {
+  transform: translateX(-100%);  
+  opacity: 0;                     
+}
+
