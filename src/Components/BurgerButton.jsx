@@ -5,7 +5,9 @@ export function BurgerButton({ toggleSidebar, isOpen }) {
   return (
     <button
       className={`burger-button ${isOpen ? "open" : ""}`}
-      onClick={toggleSidebar}
+      onClick={() => {
+  toggleSidebar(!isOpen);
+}}
     >
       <span></span>
       <span></span>

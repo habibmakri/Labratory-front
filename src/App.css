@@ -1,11 +1,22 @@
+@font-face {
+    font-family: 'Nunito';
+    src: url('./Nunito/static/Nunito-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
 #root {
   /* max-width: 1280px;
   margin: 0 auto;
   padding: 2rem; */
   width: 100%;
   text-align: center;
+  font-family: 'Nunito',sans-serif;
 }
-
+*, ::after, ::before {
+  box-sizing: border-box;
+}
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -135,3 +146,88 @@
   opacity: 0;                     
 }
 
+/***************** Titles **************************/
+.content-title{
+  font-size: 24px;
+  text-align: left;
+  margin-left: 25px;
+}
+.title-container{
+  padding: 25px 25px 0px 25px;
+  border-bottom: .5px solid #d9d9d9;
+  display: flex;
+  justify-content: space-between;
+
+}
+/***************** content Table **************************/
+
+.containt-table{
+  padding-top: .5rem !important;
+  justify-self: center;
+  border-bottom: 1px solid #d9d9d9;
+  width: 95%;
+  border-spacing: 0;
+  border-collapse: separate;
+  margin: 10px;
+}
+.containt-table thead{
+  border-color: inherit;
+  border-style: solid;
+  border-width: 0;
+}
+.containt-table tbody{
+  border-color: inherit;
+  border-style: solid;
+  border-width: 0;
+}
+.containt-table tbody tr{
+  box-shadow: 0px 2px 3px rgba(1, 41, 112, 0.1); 
+  vertical-align: top;
+  padding: 8px 10px;
+}
+.containt-table td{
+  vertical-align: top;
+  padding: 8px 10px;
+}
+/***************** Buttons **************************/
+.red-btn{
+  color:white;
+  background-color: #bb2d3b;
+  border-color: #bb2d3b;
+  font-size: 11px;
+  height: 30px;          
+  min-height: 30px;      
+  max-height: 30px;      
+  padding: 0 16px;       
+  line-height: 30px;     
+  display: inline-block; 
+  box-sizing: border-box;
+}
+.green-btn{
+  color:white;
+  background-color: #43b656;
+  border-color: #43b656;
+  font-size: 11px;
+  margin: 4px;
+  height: 30px;          
+  min-height: 30px;      
+  max-height: 30px;      
+  padding: 0 16px;       
+  line-height: 30px;     
+  display: inline-block; 
+  box-sizing: border-box;
+}
+.yellow-btn{
+  color:white;
+  background-color: #3094e6;
+  border-color: #3094e6;
+  font-size: 11px;
+  margin: 4px;
+  height: 30px;          
+  min-height: 30px;      
+  max-height: 30px;      
+  padding: 0 16px;       
+  line-height: 30px;     
+  display: inline-block; 
+  box-sizing: border-box;
+}

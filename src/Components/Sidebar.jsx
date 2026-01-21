@@ -1,14 +1,14 @@
 import { useState } from "react";
 
-export function Sidebar({isOpen}) {
+export function Sidebar({isOpen,setPage}) {
 
   return (
     <div className={isOpen ? "sidebar open" : "sidebar closed"}>
       <div className="menu">
-        <button className="menu-btn">Chercheur</button>
-        <button className="menu-btn">Laboratoire</button>
-        <button className="menu-btn">Experiences</button>
-        <button className="menu-btn">About</button>
+        <button className="menu-btn" onClick={() => setPage("chercheur")}>Chercheur</button>
+        <button className="menu-btn" onClick={() => setPage("laboratoire")}>Laboratoire</button>
+        <button className="menu-btn" onClick={() => setPage("experience")}>Experiences</button>
+        <button className="menu-btn" onClick={() => setPage("about")}>About</button>
       </div>
     </div>
   );
